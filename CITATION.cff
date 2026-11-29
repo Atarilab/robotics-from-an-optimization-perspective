@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use the book or its companion materials, please cite the book using the preferred citation below."
+title: "Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems — Companion Materials"
+authors:
+  - family-names: Khadiv
+    given-names: Majid
+repository-code: "https://github.com/Atarilab/robotics-from-an-optimization-perspective"
+url: "https://github.com/Atarilab/robotics-from-an-optimization-perspective"
+preferred-citation:
+  type: book
+  title: "Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems"
+  authors:
+    - family-names: Khadiv
+      given-names: Majid
+  year: 2026
+  date-published: "2026-11-29"
+  edition: "Teaching draft"
+  notes: "Version dated 29 November 2026"
+  url: "https://github.com/Atarilab/robotics-from-an-optimization-perspective/blob/main/robotics-from-an-optimization-perspective.pdf"

@@ -2,6 +2,27 @@
 
 Companion code for **Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems**, by Majid Khadiv, ATARI Lab, Technical University of Munich.
 
+## Cite the book
+
+If you use the book or its companion materials, please cite:
+
+> Khadiv, M. (2026). *Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems*. Teaching draft, 29 November 2026.
+
+[Read the book](robotics-from-an-optimization-perspective.pdf) · [Download BibTeX](CITATION.bib)
+
+```bibtex
+@book{khadiv2026robotics,
+  author = {Khadiv, Majid},
+  title = {Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems},
+  year = {2026},
+  edition = {Teaching draft},
+  note = {Version dated 29 November 2026},
+  url = {https://github.com/Atarilab/robotics-from-an-optimization-perspective/blob/main/robotics-from-an-optimization-perspective.pdf}
+}
+```
+
+GitHub's **Cite this repository** button provides the preferred book citation in APA and BibTeX formats through [`CITATION.cff`](CITATION.cff). This is a teaching draft; use the date shown in the version you consulted. For reproducibility, also record the repository commit when citing particular companion-code results.
+
 ## Find material by chapter
 
 One folder per **book chapter**. Lecture L4 combines Chapters 4–6; lecture and chapter numbers are therefore listed separately. Only available material is linked.
