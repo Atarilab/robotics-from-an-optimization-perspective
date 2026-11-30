@@ -1,10 +1,10 @@
-# Chapter 3 — Rigid-body motion
+# Chapter 3 — Rigid-Body Motion
 
-Lecture: **L3** · [All chapters](../../README.md)
+Lecture: **L3** · [All chapters](../README.md)
 
 | Notebook | What it covers |
 | --- | --- |
-| [01 screw motion](01_screw_motion.ipynb) | Screw-motion GUI: target poses, screw axes, pitch, and velocity decomposition. |
+| [Screw motion](01_screw_motion.ipynb) | Screw-motion GUI: target poses, screw axes, pitch, and velocity decomposition. |
 
 [Launch the screw-motion GUI](https://htmlpreview.github.io/?https://github.com/Atarilab/robotics-from-an-optimization-perspective/blob/main/chapters/03-rigid-body-motion/screw_motion.html).
 
