@@ -1,0 +1,185 @@
+{
+  "book_title": "Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems",
+  "book_version": "Teaching draft — 30 November 2026",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Introduction to Modern Robotics",
+      "part": 1,
+      "directory": "chapters/01-introduction",
+      "lecture": "L1",
+      "material_available": false
+    },
+    {
+      "number": 2,
+      "title": "Configuration Space",
+      "part": 1,
+      "directory": "chapters/02-configuration-space",
+      "lecture": "L2",
+      "material_available": false
+    },
+    {
+      "number": 3,
+      "title": "Rigid-Body Motion",
+      "part": 1,
+      "directory": "chapters/03-rigid-body-motion",
+      "lecture": "L3",
+      "material_available": true
+    },
+    {
+      "number": 4,
+      "title": "Robot Kinematics",
+      "part": 1,
+      "directory": "chapters/04-robot-kinematics",
+      "lecture": "L4",
+      "material_available": true
+    },
+    {
+      "number": 5,
+      "title": "Robot Dynamics",
+      "part": 1,
+      "directory": "chapters/05-dynamics",
+      "lecture": "L5",
+      "material_available": false
+    },
+    {
+      "number": 6,
+      "title": "Constrained Inverse Kinematics and Dynamics",
+      "part": 1,
+      "directory": "chapters/06-constrained-kinematics-dynamics",
+      "lecture": "L6",
+      "material_available": false
+    },
+    {
+      "number": 7,
+      "title": "Motion Planning",
+      "part": 1,
+      "directory": "chapters/07-planning",
+      "lecture": "L7",
+      "material_available": false
+    },
+    {
+      "number": 8,
+      "title": "Robot Control",
+      "part": 1,
+      "directory": "chapters/08-control",
+      "lecture": "L8",
+      "material_available": false
+    },
+    {
+      "number": 9,
+      "title": "Optimal Control",
+      "part": 1,
+      "directory": "chapters/09-optimal-control",
+      "lecture": "L9",
+      "material_available": false
+    },
+    {
+      "number": 10,
+      "title": "Perception and State Estimation",
+      "part": 1,
+      "directory": "chapters/10-perception-state-estimation",
+      "lecture": "L10",
+      "material_available": false
+    },
+    {
+      "number": 11,
+      "title": "Reinforcement Learning",
+      "part": 1,
+      "directory": "chapters/11-reinforcement-learning",
+      "lecture": null,
+      "material_available": false
+    },
+    {
+      "number": 12,
+      "title": "Imitation Learning",
+      "part": 1,
+      "directory": "chapters/12-imitation-learning",
+      "lecture": null,
+      "material_available": false
+    },
+    {
+      "number": 13,
+      "title": "Collision Detection and Contact Geometry",
+      "part": 2,
+      "directory": "chapters/13-collision-detection",
+      "lecture": null,
+      "material_available": false
+    },
+    {
+      "number": 14,
+      "title": "Rigid Contact and Complementarity",
+      "part": 2,
+      "directory": "chapters/14-rigid-contact",
+      "lecture": null,
+      "material_available": false
+    },
+    {
+      "number": 15,
+      "title": "Compliant Contact Models",
+      "part": 2,
+      "directory": "chapters/15-compliant-contact",
+      "lecture": null,
+      "material_available": false
+    },
+    {
+      "number": 16,
+      "title": "Deformable Objects and Finite-Element Methods",
+      "part": 2,
+      "directory": "chapters/16-deformable-objects",
+      "lecture": null,
+      "material_available": false
+    },
+    {
+      "number": 17,
+      "title": "Contact Planning and Control",
+      "part": 2,
+      "directory": "chapters/17-contact-planning-control",
+      "lecture": null,
+      "material_available": false
+    },
+    {
+      "number": 18,
+      "title": "Learning for Contact-rich Robotics",
+      "part": 2,
+      "directory": "chapters/18-contact-rich-learning",
+      "lecture": null,
+      "material_available": false
+    },
+    {
+      "number": 19,
+      "title": "Ethical Questions and Dual Use",
+      "part": 2,
+      "directory": "chapters/19-ethics-dual-use",
+      "lecture": null,
+      "material_available": false
+    }
+  ],
+  "appendices": [
+    {
+      "letter": "A",
+      "title": "Lie Groups and Local Coordinates",
+      "material_available": false
+    },
+    {
+      "letter": "B",
+      "title": "Optimization Foundations and Numerical Methods",
+      "material_available": false
+    },
+    {
+      "letter": "C",
+      "title": "Holonomic and Nonholonomic Constraints",
+      "material_available": false
+    },
+    {
+      "letter": "D",
+      "title": "Calculating Derivatives",
+      "material_available": false
+    },
+    {
+      "letter": "E",
+      "title": "Neural Networks and Backpropagation",
+      "material_available": false
+    }
+  ]
+}
