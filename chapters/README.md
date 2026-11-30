@@ -1,0 +1,16 @@
+# Companion materials by book chapter
+
+The current book has **19 chapters**. [Read the book](../robotics-from-an-optimization-perspective.pdf) or use the [complete chapter and appendix index](../README.md#find-material-by-chapter).
+
+## Available code
+
+- [Chapter 3 — Rigid-Body Motion](03-rigid-body-motion/): screw motion, twists, and an interactive GUI.
+- [Chapter 4 — Robot Kinematics](04-robot-kinematics/): forward, velocity, acceleration, and inverse kinematics; five notebooks and a manipulability GUI.
+
+## Following chapters
+
+Chapter 5 is **Robot Dynamics** and Chapter 6 is **Constrained Inverse Kinematics and Dynamics**. Their companion notebooks are not yet available. The full sequence and future directory names are recorded in [book-chapters.json](../book-chapters.json).
+
+## Earlier links
+
+`04-forward-kinematics/`, `05-velocity-kinematics/`, and `06-inverse-kinematics/` are compatibility directories for older slide links. Their material now lives in `04-robot-kinematics/`; they do not designate the current Chapters 5 and 6.
