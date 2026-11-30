@@ -1,16 +1,9 @@
-# Chapter 4 — Forward kinematics
+# Material moved to Chapter 4 — Robot Kinematics
 
-Lecture: **L4** · [All chapters](../../README.md)
+Forward kinematics, velocity kinematics, and inverse kinematics now belong to one book chapter and lecture **L4**. This folder contains compatibility links for earlier course PDFs; it is not a separate current chapter.
 
-| Notebook | What it covers |
-| --- | --- |
-| [01 planar arm and pinocchio](01_planar_arm_and_pinocchio.ipynb) | Planar 2R geometry, PoE, standard DH, complete URDF, and Pinocchio frame placements. |
+[Open the Chapter 4 index](../04-robot-kinematics/) · [Current book chapters](../README.md)
 
-From the repository root:
+- [Forward kinematics](../04-robot-kinematics/01_planar_arm_and_pinocchio.ipynb)
 
-```bash
-python -m pip install -r requirements-kinematics.txt
-jupyter lab chapters/04-forward-kinematics/01_planar_arm_and_pinocchio.ipynb
-```
-
-Select **Run All Cells**. Each notebook is self-contained and states frames, units, dependencies, and checks. GitHub displays saved results but does not execute notebooks.
+In the current book, **Chapter 5 is Robot Dynamics** and **Chapter 6 is Constrained Inverse Kinematics and Dynamics**.
