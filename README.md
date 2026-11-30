@@ -6,7 +6,7 @@ Companion code for **Robotics from an Optimization Perspective: From Foundations
 
 If you use the book or its companion materials, please cite:
 
-> Khadiv, M. (2026). *Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems*. Teaching draft, 29 November 2026.
+> Khadiv, M. (2026). *Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems*. Teaching draft, 30 November 2026.
 
 [Read the book](robotics-from-an-optimization-perspective.pdf) · [Download BibTeX](CITATION.bib)
 
@@ -16,7 +16,7 @@ If you use the book or its companion materials, please cite:
   title = {Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems},
   year = {2026},
   edition = {Teaching draft},
-  note = {Version dated 29 November 2026},
+  note = {Version dated 30 November 2026},
   url = {https://github.com/Atarilab/robotics-from-an-optimization-perspective/blob/main/robotics-from-an-optimization-perspective.pdf}
 }
 ```
