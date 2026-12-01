@@ -4,7 +4,7 @@ Book PDF, Python notebooks, and interactive visualizations for **Robotics from a
 
 [Read the latest book](robotics-from-an-optimization-perspective.pdf) · [Chapter 3: rigid-body motion](chapters/03-rigid-body-motion/) · [Chapter 4: robot kinematics](chapters/04-robot-kinematics/) · [Run the notebooks](#run-the-notebooks) · [Cite the book](#cite-the-book)
 
-The chapter names below match the **30 November 2026 teaching draft: 19 chapters and five appendices**. **Chapter 4 / L4 now combines forward, velocity, acceleration, and inverse kinematics. Chapter 5 is Robot Dynamics; Chapter 6 is Constrained Inverse Kinematics and Dynamics.** Executable material currently accompanies Chapters 3 and 4; the other topics are available in the book PDF.
+The chapter names below match the **1 December 2026 teaching draft: 19 chapters and five appendices**. **Chapter 4 / L4 now combines forward, velocity, acceleration, and inverse kinematics. Chapter 5 is Robot Dynamics; Chapter 6 is Constrained Inverse Kinematics and Dynamics.** Executable material currently accompanies Chapters 3 and 4; the other topics are available in the book PDF.
 
 ## Find material by chapter
 
@@ -54,7 +54,7 @@ These appendices are included in the book. Separate companion notebooks are not 
 
 ### L4 slide-to-notebook map
 
-Numbering follows the **47-slide deck revised on 30 November 2026**. Titles identify the topic if the slides are reordered later.
+Numbering follows the **47-slide deck revised on 1 December 2026**. Titles identify the topic if the slides are reordered later.
 
 | Slide(s) | Topic | Material |
 | --- | --- | --- |
@@ -130,7 +130,7 @@ The old `04-forward-kinematics`, `05-velocity-kinematics`, and `06-inverse-kinem
 
 If you use the book or its companion materials, please cite:
 
-> Khadiv, M. (2026). *Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems*. Teaching draft, 30 November 2026.
+> Khadiv, M. (2026). *Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems*. Teaching draft, 1 December 2026.
 
 [Read the book](robotics-from-an-optimization-perspective.pdf) · [Download BibTeX](CITATION.bib)
 
@@ -140,7 +140,7 @@ If you use the book or its companion materials, please cite:
   title = {Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems},
   year = {2026},
   edition = {Teaching draft},
-  note = {Version dated 30 November 2026},
+  note = {Version dated 1 December 2026},
   url = {https://github.com/Atarilab/robotics-from-an-optimization-perspective/blob/main/robotics-from-an-optimization-perspective.pdf}
 }
 ```
