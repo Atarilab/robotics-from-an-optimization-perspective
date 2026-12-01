@@ -12,7 +12,7 @@ Lecture **L4** covers forward kinematics, velocity and acceleration kinematics, 
 | 4 | [Interactive manipulability](04_interactive_manipulability.ipynb) | Joint-angle sliders, velocity/force ellipses, singular values of the Jacobian, and singular postures | 30, 32 |
 | 5 | [Inverse kinematics](05_inverse_kinematics.ipynb) | Analytic branches, Newton steps, pose errors, damping, and null-space motion | 33–46 |
 
-Slide references follow the 47-slide L4 deck dated 30 November 2026. Use the topic titles if a later revision moves slides.
+Slide references follow the 47-slide L4 deck dated 1 December 2026. Use the topic titles if a later revision moves slides.
 
 ## Interactive visualization
 
