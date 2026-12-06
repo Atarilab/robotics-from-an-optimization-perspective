@@ -1,37 +1,33 @@
 # Robotics from an Optimization Perspective
 
-Book PDF, Python notebooks, and interactive visualizations for **Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems**, by Majid Khadiv, ATARI Lab, Technical University of Munich.
-
-[Read the latest book](robotics-from-an-optimization-perspective.pdf) · [Chapter 3: rigid-body motion](chapters/03-rigid-body-motion/) · [Chapter 4: robot kinematics](chapters/04-robot-kinematics/) · [Chapter 5: robot dynamics](chapters/05-dynamics/) · [Run the notebooks](#run-the-notebooks) · [Cite the book](#cite-the-book)
-
-The chapter names below match the **6 December 2026 teaching draft: 18 chapters and five appendices**. **Chapter 4 / L4 combines forward, velocity, acceleration, and inverse kinematics. Chapter 5 / L5 covers Robot Dynamics. Constrained inverse kinematics and dynamics now belong to Chapter 7, Robot Control.** Executable material accompanies Chapters 3–5.
+[Read the latest book PDF](robotics-from-an-optimization-perspective.pdf) · [Cite the book](#cite-the-book)
 
 ## Find material by chapter
 
-Chapters 1–11 cover foundations; Chapters 12–18 cover contact-rich robotics and the closing ethics discussion. Lecture identifiers remain those of the existing decks, so they do not always match the current chapter numbers. The machine-readable [chapter index](book-chapters.json) records the same names and availability.
+The table follows the current **18-chapter book**. Chapters 1–11 cover foundations; Chapters 12–18 cover contact-rich robotics and ethical questions. Lecture numbers refer to the existing **2026–2027 decks**, whose numbering differs from the book after Chapter 5. The [machine-readable chapter index](book-chapters.json) uses the same chapter titles and lecture mapping.
 
-| Chapter | Current book title | Lecture | Companion code |
+| Book chapter | Current chapter title | Corresponding lecture(s) | Companion code |
 | --- | --- | --- | --- |
-| 1 | Introduction to Modern Robotics | L1 | Notebooks not yet available |
-| 2 | Configuration Space | L2 | Notebooks not yet available |
-| 3 | [Rigid-Body Motion](chapters/03-rigid-body-motion/) | L3 | Screw-motion notebook and browser GUI |
-| 4 | [Robot Kinematics](chapters/04-robot-kinematics/) | L4 | Five notebooks and velocity/force GUI |
-| 5 | [Robot Dynamics](chapters/05-dynamics/) | L5 | Four worked dynamics notebooks with plots and interactive controls |
-| 6 | Motion Planning | L7 | Notebooks not yet available |
-| 7 | Robot Control | L6 / L8 | Notebooks not yet available |
-| 8 | Optimal Control | L9 | Notebooks not yet available |
-| 9 | Perception and State Estimation | L10 | Notebooks not yet available |
-| 10 | Reinforcement Learning | — | Notebooks not yet available |
-| 11 | Imitation Learning | — | Notebooks not yet available |
-| 12 | Collision Detection and Contact Geometry | — | Notebooks not yet available |
-| 13 | Rigid Contact and Complementarity | — | Notebooks not yet available |
-| 14 | Compliant Contact Models | — | Notebooks not yet available |
-| 15 | Deformable Objects and Finite-Element Methods | — | Notebooks not yet available |
-| 16 | Contact Planning and Control | — | Notebooks not yet available |
-| 17 | Learning for Contact-rich Robotics | — | Notebooks not yet available |
-| 18 | Ethical Questions and Dual Use | — | Notebooks not yet available |
+| 1 | Introduction to Modern Robotics | L1 — Introduction | Notebooks not yet available |
+| 2 | Configuration Space | L2 — Configuration Space | Notebooks not yet available |
+| 3 | [Rigid-Body Motion](chapters/03-rigid-body-motion/) | L3 — Rigid-Body Motion | Rotation-representation notebook, screw-motion notebook, and browser GUI |
+| 4 | [Robot Kinematics](chapters/04-robot-kinematics/) | L4 — Forward, velocity, acceleration, and inverse kinematics | Five notebooks and velocity/force GUI |
+| 5 | [Robot Dynamics](chapters/05-dynamics/) | L5 — Robot Dynamics and Recursive Algorithms | Four worked dynamics notebooks with plots and interactive controls |
+| 6 | Motion Planning | L7 — Motion Planning | Notebooks not yet available |
+| 7 | Robot Control | L6 — IK/ID as quadratic programs; L8 — Robot Control | Notebooks not yet available |
+| 8 | Optimal Control | L9 — Optimal Control | Notebooks not yet available |
+| 9 | Perception and State Estimation | L10 — Perception and State Estimation | Notebooks not yet available |
+| 10 | Reinforcement Learning | Not yet prepared | Notebooks not yet available |
+| 11 | Imitation Learning | Not yet prepared | Notebooks not yet available |
+| 12 | Collision Detection and Contact Geometry | Not yet prepared | Notebooks not yet available |
+| 13 | Rigid Contact and Complementarity | Not yet prepared | Notebooks not yet available |
+| 14 | Compliant Contact Models | Not yet prepared | Notebooks not yet available |
+| 15 | Deformable Objects and Finite-Element Methods | Not yet prepared | Notebooks not yet available |
+| 16 | Contact Planning and Control | Not yet prepared | Notebooks not yet available |
+| 17 | Learning for Contact-rich Robotics | Not yet prepared | Notebooks not yet available |
+| 18 | Ethical Questions and Dual Use | Not yet prepared | Notebooks not yet available |
 
-Chapter 9 includes perception, state estimation, and system identification. Chapters 14 and 15 separately cover compliant contact and deformable objects / finite-element methods. Chapter 7 incorporates the former constrained IK/ID chapter.
+**Chapter 4** combines forward, velocity, acceleration, and inverse kinematics. **Chapter 7** combines control with the former constrained IK/ID chapter, so it corresponds to both L6 and L8. **Chapter 9** also includes system identification. **Chapters 14 and 15** separately cover compliant contact and deformable objects / finite-element methods. “Not yet prepared” refers to a dedicated current lecture deck, not to the availability of the book chapter.
 
 ### Appendices
 
@@ -47,7 +43,7 @@ These appendices are included in the book. Separate companion notebooks are not 
 
 ## Start with a lecture
 
-- **L3 / Chapter 3:** [Screw-motion notebook](chapters/03-rigid-body-motion/01_screw_motion.ipynb) · [Browser GUI](https://htmlpreview.github.io/?https://github.com/Atarilab/robotics-from-an-optimization-perspective/blob/main/chapters/03-rigid-body-motion/screw_motion.html).
+- **L3 / Chapter 3:** [Rotation representations](chapters/03-rigid-body-motion/02_rotation_representations.ipynb) · [Screw-motion notebook](chapters/03-rigid-body-motion/01_screw_motion.ipynb) · [Browser GUI](https://htmlpreview.github.io/?https://github.com/Atarilab/robotics-from-an-optimization-perspective/blob/main/chapters/03-rigid-body-motion/screw_motion.html).
 - **L4 / Chapter 4:** [Forward kinematics](chapters/04-robot-kinematics/01_planar_arm_and_pinocchio.ipynb) → [Jacobians and accelerations](chapters/04-robot-kinematics/02_jacobians_and_accelerations.ipynb) → [Pinocchio coordinate and acceleration examples](chapters/04-robot-kinematics/03_pinocchio_analytic_jacobians_and_accelerations.ipynb) → [Manipulability](chapters/04-robot-kinematics/04_interactive_manipulability.ipynb) → [Inverse kinematics](chapters/04-robot-kinematics/05_inverse_kinematics.ipynb).
 - **L4 interactive demo:** [Velocity and force ellipses](https://htmlpreview.github.io/?https://github.com/Atarilab/robotics-from-an-optimization-perspective/blob/main/chapters/04-robot-kinematics/manipulability.html), with joint-angle sliders; no Python installation required.
 
@@ -82,7 +78,7 @@ jupyter lab
 
 On Windows activate with `.venv\Scripts\activate`. For L5, `requirements-dynamics.txt` uses the same dependency set as L4. For L3 alone, install `requirements.txt`; Pinocchio is not required. Its pip distribution is named **pin**, while the Python import is `pinocchio`.
 
-Open the chapter notebook and select **Run All Cells**. Each L4 and L5 notebook contains a complete example, numerical checks, and plots; no meshes, private files, or robot assets are needed. The L3 notebook generates a self-contained HTML GUI that can be opened offline. GitHub's preview displays saved notebook outputs but does not run code.
+Open the chapter notebook and select **Run All Cells**. Each L4 and L5 notebook contains a complete example, numerical checks, and plots; no meshes, private files, or robot assets are needed. The L3 screw-motion notebook generates a self-contained HTML GUI that can be opened offline. The rotation-representation notebook has saved figures and an interactive Jupyter viewer. GitHub's preview displays saved notebook outputs but does not run code.
 
 ## Repository structure
 
@@ -94,6 +90,7 @@ chapters/
   03-rigid-body-motion/
     README.md
     01_screw_motion.ipynb
+    02_rotation_representations.ipynb
     screw_motion.html
   04-robot-kinematics/
     README.md
