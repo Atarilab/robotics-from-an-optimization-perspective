@@ -1,0 +1,2 @@
+# L5 uses the same tested Pinocchio environment as L4.
+-r requirements-kinematics.txt

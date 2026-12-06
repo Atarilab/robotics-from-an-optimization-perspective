@@ -1,6 +1,6 @@
 {
   "book_title": "Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems",
-  "book_version": "Teaching draft — 1 December 2026",
+  "book_version": "Teaching draft — 6 December 2026",
   "chapters": [
     {
       "number": 1,
@@ -40,117 +40,109 @@
       "part": 1,
       "directory": "chapters/05-dynamics",
       "lecture": "L5",
-      "material_available": false
+      "material_available": true
     },
     {
       "number": 6,
-      "title": "Constrained Inverse Kinematics and Dynamics",
-      "part": 1,
-      "directory": "chapters/06-constrained-kinematics-dynamics",
-      "lecture": "L6",
-      "material_available": false
-    },
-    {
-      "number": 7,
       "title": "Motion Planning",
       "part": 1,
-      "directory": "chapters/07-planning",
+      "directory": "chapters/06-planning",
       "lecture": "L7",
       "material_available": false
     },
     {
-      "number": 8,
+      "number": 7,
       "title": "Robot Control",
       "part": 1,
-      "directory": "chapters/08-control",
-      "lecture": "L8",
+      "directory": "chapters/07-control",
+      "lecture": "L6 / L8",
       "material_available": false
     },
     {
-      "number": 9,
+      "number": 8,
       "title": "Optimal Control",
       "part": 1,
-      "directory": "chapters/09-optimal-control",
+      "directory": "chapters/08-optimal-control",
       "lecture": "L9",
       "material_available": false
     },
     {
-      "number": 10,
+      "number": 9,
       "title": "Perception and State Estimation",
       "part": 1,
-      "directory": "chapters/10-perception-state-estimation",
+      "directory": "chapters/09-perception-state-estimation",
       "lecture": "L10",
       "material_available": false
     },
     {
-      "number": 11,
+      "number": 10,
       "title": "Reinforcement Learning",
       "part": 1,
-      "directory": "chapters/11-reinforcement-learning",
+      "directory": "chapters/10-reinforcement-learning",
+      "lecture": null,
+      "material_available": false
+    },
+    {
+      "number": 11,
+      "title": "Imitation Learning",
+      "part": 1,
+      "directory": "chapters/11-imitation-learning",
       "lecture": null,
       "material_available": false
     },
     {
       "number": 12,
-      "title": "Imitation Learning",
-      "part": 1,
-      "directory": "chapters/12-imitation-learning",
+      "title": "Collision Detection and Contact Geometry",
+      "part": 2,
+      "directory": "chapters/12-collision-detection",
       "lecture": null,
       "material_available": false
     },
     {
       "number": 13,
-      "title": "Collision Detection and Contact Geometry",
+      "title": "Rigid Contact and Complementarity",
       "part": 2,
-      "directory": "chapters/13-collision-detection",
+      "directory": "chapters/13-rigid-contact",
       "lecture": null,
       "material_available": false
     },
     {
       "number": 14,
-      "title": "Rigid Contact and Complementarity",
+      "title": "Compliant Contact Models",
       "part": 2,
-      "directory": "chapters/14-rigid-contact",
+      "directory": "chapters/14-compliant-contact",
       "lecture": null,
       "material_available": false
     },
     {
       "number": 15,
-      "title": "Compliant Contact Models",
+      "title": "Deformable Objects and Finite-Element Methods",
       "part": 2,
-      "directory": "chapters/15-compliant-contact",
+      "directory": "chapters/15-deformable-objects",
       "lecture": null,
       "material_available": false
     },
     {
       "number": 16,
-      "title": "Deformable Objects and Finite-Element Methods",
+      "title": "Contact Planning and Control",
       "part": 2,
-      "directory": "chapters/16-deformable-objects",
+      "directory": "chapters/16-contact-planning-control",
       "lecture": null,
       "material_available": false
     },
     {
       "number": 17,
-      "title": "Contact Planning and Control",
+      "title": "Learning for Contact-rich Robotics",
       "part": 2,
-      "directory": "chapters/17-contact-planning-control",
+      "directory": "chapters/17-contact-rich-learning",
       "lecture": null,
       "material_available": false
     },
     {
       "number": 18,
-      "title": "Learning for Contact-rich Robotics",
-      "part": 2,
-      "directory": "chapters/18-contact-rich-learning",
-      "lecture": null,
-      "material_available": false
-    },
-    {
-      "number": 19,
       "title": "Ethical Questions and Dual Use",
       "part": 2,
-      "directory": "chapters/19-ethics-dual-use",
+      "directory": "chapters/18-ethics-dual-use",
       "lecture": null,
       "material_available": false
     }
