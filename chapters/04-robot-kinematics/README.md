@@ -31,4 +31,4 @@ Open a notebook and select **Run All Cells**. Each is self-contained and include
 
 Notation matches the book: `v` is generalized velocity, $v_{\mathrm{task}}$ is task-space velocity, and `u` denotes a control input at a stated interface. Twists use linear-first order. The world frame is fixed; body and tool frames move with their bodies.
 
-Chapter 5 continues with **Robot Dynamics**; Chapter 6 develops **Constrained Inverse Kinematics and Dynamics** as optimization problems. Their companion notebooks are not yet available.
+Chapter 5 continues with [Robot Dynamics](../05-dynamics/), including four worked notebooks. Chapter 6 covers **Motion Planning**; Chapter 7 develops **Robot Control**, including constrained inverse kinematics and dynamics.
