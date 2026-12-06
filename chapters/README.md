@@ -4,7 +4,7 @@ The current book has **18 chapters**. [Read the book](../robotics-from-an-optimi
 
 ## Available code
 
-- [Chapter 3 — Rigid-Body Motion](03-rigid-body-motion/): screw motion, twists, and an interactive GUI.
+- [Chapter 3 — Rigid-Body Motion](03-rigid-body-motion/): rotation representations, ambiguity and singularity, interpolation, screw motion, twists, and interactive visualizations.
 - [Chapter 4 — Robot Kinematics](04-robot-kinematics/): forward, velocity, acceleration, and inverse kinematics; five notebooks and a manipulability GUI.
 
 - [Chapter 5 — Robot Dynamics](05-dynamics/): energy, equations of motion, RNEA/CRBA/ABA, external loads, and free-flight integration.
