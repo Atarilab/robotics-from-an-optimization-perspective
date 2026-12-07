@@ -113,6 +113,10 @@ requirements-dynamics.txt
 
 The old `04-forward-kinematics`, `05-velocity-kinematics`, and `06-inverse-kinematics` folders contain compatibility links to Chapter 4. They preserve URLs in previously distributed slides and PDFs. New material uses the current chapter directory. The root-level L3 files are also compatibility links.
 
+## Implementation details
+
+The book develops the theory independently of software. The [companion implementation guide](IMPLEMENTATION.md) records Pinocchio API calls, frame and storage conventions, dynamics checks, and links to the executable examples.
+
 ## Conventions
 
 - `T_ab` maps coordinates from frame `b` to frame `a`; frames are right-handed. The world frame is fixed and inertial; body/tool frames move with the robot.
@@ -135,7 +139,7 @@ The old `04-forward-kinematics`, `05-velocity-kinematics`, and `06-inverse-kinem
 
 If you use the book or its companion materials, please cite:
 
-> Khadiv, M. (2026). *Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems*. Teaching draft, 6 December 2026.
+> Khadiv, M. (2026). *Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems*. Teaching draft, 7 December 2026.
 
 [Read the book](robotics-from-an-optimization-perspective.pdf) · [Download BibTeX](CITATION.bib)
 
@@ -145,7 +149,7 @@ If you use the book or its companion materials, please cite:
   title = {Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems},
   year = {2026},
   edition = {Teaching draft},
-  note = {Version dated 6 December 2026},
+  note = {Version dated 7 December 2026},
   url = {https://github.com/Atarilab/robotics-from-an-optimization-perspective/blob/main/robotics-from-an-optimization-perspective.pdf}
 }
 ```
