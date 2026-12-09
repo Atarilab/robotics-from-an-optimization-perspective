@@ -13,7 +13,6 @@ preferred-citation:
     - family-names: Khadiv
       given-names: Majid
   year: 2026
-  date-published: "2026-12-07"
-  edition: "Teaching draft"
-  notes: "Version dated 7 December 2026"
+  date-published: "2026-12-09"
+  notes: "Version dated 9 December 2026"
   url: "https://github.com/Atarilab/robotics-from-an-optimization-perspective/blob/main/robotics-from-an-optimization-perspective.pdf"

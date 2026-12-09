@@ -4,7 +4,7 @@
 
 ## Find material by chapter
 
-The table follows the current **18-chapter book**. Chapters 1–11 cover foundations; Chapters 12–18 cover contact-rich robotics and ethical questions. Lecture numbers refer to the existing **2026–2027 decks**, whose numbering differs from the book after Chapter 5. The [machine-readable chapter index](book-chapters.json) uses the same chapter titles and lecture mapping.
+The table follows the current **19-chapter book**. Chapters 1–11 cover foundations; Chapters 12–19 cover contact-rich robotics and ethical questions. Lecture numbers refer to the existing **2026–2027 decks**, whose numbering differs from the book after Chapter 5. The [machine-readable chapter index](book-chapters.json) uses the same chapter titles and lecture mapping.
 
 | Book chapter | Current chapter title | Corresponding lecture(s) | Companion code |
 | --- | --- | --- | --- |
@@ -23,11 +23,12 @@ The table follows the current **18-chapter book**. Chapters 1–11 cover foundat
 | 13 | Rigid Contact and Complementarity | Not yet prepared | Notebooks not yet available |
 | 14 | Compliant Contact Models | Not yet prepared | Notebooks not yet available |
 | 15 | Deformable Objects and Finite-Element Methods | Not yet prepared | Notebooks not yet available |
-| 16 | Contact Planning and Control | Not yet prepared | Notebooks not yet available |
-| 17 | Learning for Contact-rich Robotics | Not yet prepared | Notebooks not yet available |
-| 18 | Ethical Questions and Dual Use | Not yet prepared | Notebooks not yet available |
+| 16 | Differentiable Simulation and World Models | Not yet prepared | Notebooks not yet available |
+| 17 | Contact Planning and Control | Not yet prepared | Notebooks not yet available |
+| 18 | Learning for Contact-rich Robotics | Not yet prepared | Notebooks not yet available |
+| 19 | Ethical Questions and Dual Use | Not yet prepared | Notebooks not yet available |
 
-**Chapter 4** combines forward, velocity, acceleration, and inverse kinematics. **Chapter 7** combines control with the former constrained IK/ID chapter, so it corresponds to both L6 and L8. **Chapter 9** also includes system identification. **Chapters 14 and 15** separately cover compliant contact and deformable objects / finite-element methods. “Not yet prepared” refers to a dedicated current lecture deck, not to the availability of the book chapter.
+**Chapter 4** combines forward, velocity, acceleration, and inverse kinematics. **Chapter 7** combines control with the former constrained IK/ID chapter, so it corresponds to both L6 and L8. **Chapter 9** also includes system identification. **Chapters 14 and 15** separately cover compliant contact and deformable objects / finite-element methods. **Chapter 16** connects differentiable simulation to learned world models. “Not yet prepared” refers to a dedicated current lecture deck, not to the availability of the book chapter.
 
 ### Appendices
 
@@ -139,7 +140,7 @@ The book develops the theory independently of software. The [companion implement
 
 If you use the book or its companion materials, please cite:
 
-> Khadiv, M. (2026). *Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems*. Teaching draft, 7 December 2026.
+> Khadiv, M. (2026). *Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems*. Version dated 9 December 2026.
 
 [Read the book](robotics-from-an-optimization-perspective.pdf) · [Download BibTeX](CITATION.bib)
 
@@ -148,12 +149,11 @@ If you use the book or its companion materials, please cite:
   author = {Khadiv, Majid},
   title = {Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems},
   year = {2026},
-  edition = {Teaching draft},
-  note = {Version dated 7 December 2026},
+  note = {Version dated 9 December 2026},
   url = {https://github.com/Atarilab/robotics-from-an-optimization-perspective/blob/main/robotics-from-an-optimization-perspective.pdf}
 }
 ```
 
-GitHub's **Cite this repository** button provides the preferred book citation in APA and BibTeX formats through [`CITATION.cff`](CITATION.cff). This is a teaching draft; use the date shown in the version you consulted. For reproducibility, also record the repository commit when citing particular companion-code results.
+GitHub's **Cite this repository** button provides the preferred book citation in APA and BibTeX formats through [`CITATION.cff`](CITATION.cff). The book is updated over time; use the date shown in the version you consulted. For reproducibility, also record the repository commit when citing particular companion-code results.
 
 [ATARI Lab — Applied and Theoretical Aspects of Robot Intelligence](https://www.ce.cit.tum.de/en/aipd/home/), Technical University of Munich.

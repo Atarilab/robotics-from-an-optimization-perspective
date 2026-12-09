@@ -1,6 +1,6 @@
 {
   "book_title": "Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems",
-  "book_version": "Teaching draft — 6 December 2026",
+  "book_version": "9 December 2026",
   "chapters": [
     {
       "number": 1,
@@ -124,25 +124,33 @@
     },
     {
       "number": 16,
-      "title": "Contact Planning and Control",
+      "title": "Differentiable Simulation and World Models",
       "part": 2,
-      "directory": "chapters/16-contact-planning-control",
+      "directory": "chapters/16-differentiable-simulation-world-models",
       "lecture": null,
       "material_available": false
     },
     {
       "number": 17,
-      "title": "Learning for Contact-rich Robotics",
+      "title": "Contact Planning and Control",
       "part": 2,
-      "directory": "chapters/17-contact-rich-learning",
+      "directory": "chapters/17-contact-planning-control",
       "lecture": null,
       "material_available": false
     },
     {
       "number": 18,
+      "title": "Learning for Contact-rich Robotics",
+      "part": 2,
+      "directory": "chapters/18-contact-rich-learning",
+      "lecture": null,
+      "material_available": false
+    },
+    {
+      "number": 19,
       "title": "Ethical Questions and Dual Use",
       "part": 2,
-      "directory": "chapters/18-ethics-dual-use",
+      "directory": "chapters/19-ethics-dual-use",
       "lecture": null,
       "material_available": false
     }
