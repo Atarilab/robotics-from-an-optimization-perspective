@@ -1,6 +1,6 @@
 {
   "book_title": "Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems",
-  "book_version": "9 December 2026",
+  "book_version": "10 December 2026",
   "chapters": [
     {
       "number": 1,
@@ -60,97 +60,89 @@
     },
     {
       "number": 8,
-      "title": "Optimal Control",
-      "part": 1,
-      "directory": "chapters/08-optimal-control",
-      "lecture": "L9",
-      "material_available": false
-    },
-    {
-      "number": 9,
       "title": "Perception and State Estimation",
       "part": 1,
-      "directory": "chapters/09-perception-state-estimation",
+      "directory": "chapters/08-perception-state-estimation",
       "lecture": "L10",
       "material_available": false
     },
     {
-      "number": 10,
-      "title": "Reinforcement Learning",
+      "number": 9,
+      "title": "Imitation Learning",
       "part": 1,
-      "directory": "chapters/10-reinforcement-learning",
+      "directory": "chapters/09-imitation-learning",
+      "lecture": null,
+      "material_available": false
+    },
+    {
+      "number": 10,
+      "title": "Collision Detection and Contact Geometry",
+      "part": 2,
+      "directory": "chapters/10-collision-detection",
       "lecture": null,
       "material_available": false
     },
     {
       "number": 11,
-      "title": "Imitation Learning",
-      "part": 1,
-      "directory": "chapters/11-imitation-learning",
+      "title": "Rigid Contact and Complementarity",
+      "part": 2,
+      "directory": "chapters/11-rigid-contact",
       "lecture": null,
       "material_available": false
     },
     {
       "number": 12,
-      "title": "Collision Detection and Contact Geometry",
+      "title": "Compliant Contact Models",
       "part": 2,
-      "directory": "chapters/12-collision-detection",
+      "directory": "chapters/12-compliant-contact",
       "lecture": null,
       "material_available": false
     },
     {
       "number": 13,
-      "title": "Rigid Contact and Complementarity",
+      "title": "Deformable Objects and Finite-Element Methods",
       "part": 2,
-      "directory": "chapters/13-rigid-contact",
+      "directory": "chapters/13-deformable-objects",
       "lecture": null,
       "material_available": false
     },
     {
       "number": 14,
-      "title": "Compliant Contact Models",
+      "title": "Differentiable Simulation and World Models",
       "part": 2,
-      "directory": "chapters/14-compliant-contact",
+      "directory": "chapters/14-differentiable-simulation-world-models",
       "lecture": null,
       "material_available": false
     },
     {
       "number": 15,
-      "title": "Deformable Objects and Finite-Element Methods",
+      "title": "Optimal Control",
       "part": 2,
-      "directory": "chapters/15-deformable-objects",
-      "lecture": null,
+      "directory": "chapters/15-optimal-control",
+      "lecture": "L9",
       "material_available": false
     },
     {
       "number": 16,
-      "title": "Differentiable Simulation and World Models",
+      "title": "Reinforcement Learning",
       "part": 2,
-      "directory": "chapters/16-differentiable-simulation-world-models",
+      "directory": "chapters/16-reinforcement-learning",
       "lecture": null,
       "material_available": false
     },
     {
       "number": 17,
-      "title": "Contact Planning and Control",
+      "title": "Contact Planning, Control, and Learning",
       "part": 2,
-      "directory": "chapters/17-contact-planning-control",
+      "directory": "chapters/17-contact-planning-control-learning",
       "lecture": null,
       "material_available": false
     },
     {
       "number": 18,
-      "title": "Learning for Contact-rich Robotics",
-      "part": 2,
-      "directory": "chapters/18-contact-rich-learning",
-      "lecture": null,
-      "material_available": false
-    },
-    {
-      "number": 19,
       "title": "Ethical Questions and Dual Use",
       "part": 2,
-      "directory": "chapters/19-ethics-dual-use",
+      "directory": "chapters/18-ethics-dual-use",
       "lecture": null,
       "material_available": false
     }

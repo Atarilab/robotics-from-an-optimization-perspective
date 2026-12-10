@@ -4,31 +4,30 @@
 
 ## Find material by chapter
 
-The table follows the current **19-chapter book**. Chapters 1–11 cover foundations; Chapters 12–19 cover contact-rich robotics and ethical questions. Lecture numbers refer to the existing **2026–2027 decks**, whose numbering differs from the book after Chapter 5. The [machine-readable chapter index](book-chapters.json) uses the same chapter titles and lecture mapping.
+The table follows the current **18-chapter book**. Part I (Chapters 1–9) develops the foundations; Part II (Chapters 10–18) develops contact and simulation models, optimal control, reinforcement learning, and their application to contact-rich robotics. Lecture numbers refer to the existing **2026–2027 decks** and are unchanged by this book reorganization. The [machine-readable chapter index](book-chapters.json) uses the same chapter titles and lecture mapping.
 
 | Book chapter | Current chapter title | Corresponding lecture(s) | Companion code |
 | --- | --- | --- | --- |
 | 1 | Introduction to Modern Robotics | L1 — Introduction | Notebooks not yet available |
 | 2 | Configuration Space | L2 — Configuration Space | Notebooks not yet available |
-| 3 | [Rigid-Body Motion](chapters/03-rigid-body-motion/) | L3 — Rigid-Body Motion | Rotation-representation notebook, screw-motion notebook, and browser GUI |
-| 4 | [Robot Kinematics](chapters/04-robot-kinematics/) | L4 — Forward, velocity, acceleration, and inverse kinematics | Five notebooks and velocity/force GUI |
-| 5 | [Robot Dynamics](chapters/05-dynamics/) | L5 — Robot Dynamics and Recursive Algorithms | Four worked dynamics notebooks with plots and interactive controls |
+| 3 | Rigid-Body Motion | Not yet prepared | Notebooks not yet available |
+| 4 | Robot Kinematics | Not yet prepared | Notebooks not yet available |
+| 5 | Robot Dynamics | Not yet prepared | Notebooks not yet available |
 | 6 | Motion Planning | L7 — Motion Planning | Notebooks not yet available |
 | 7 | Robot Control | L6 — IK/ID as quadratic programs; L8 — Robot Control | Notebooks not yet available |
-| 8 | Optimal Control | L9 — Optimal Control | Notebooks not yet available |
-| 9 | Perception and State Estimation | L10 — Perception and State Estimation | Notebooks not yet available |
-| 10 | Reinforcement Learning | Not yet prepared | Notebooks not yet available |
-| 11 | Imitation Learning | Not yet prepared | Notebooks not yet available |
-| 12 | Collision Detection and Contact Geometry | Not yet prepared | Notebooks not yet available |
-| 13 | Rigid Contact and Complementarity | Not yet prepared | Notebooks not yet available |
-| 14 | Compliant Contact Models | Not yet prepared | Notebooks not yet available |
-| 15 | Deformable Objects and Finite-Element Methods | Not yet prepared | Notebooks not yet available |
-| 16 | Differentiable Simulation and World Models | Not yet prepared | Notebooks not yet available |
-| 17 | Contact Planning and Control | Not yet prepared | Notebooks not yet available |
-| 18 | Learning for Contact-rich Robotics | Not yet prepared | Notebooks not yet available |
-| 19 | Ethical Questions and Dual Use | Not yet prepared | Notebooks not yet available |
+| 8 | Perception and State Estimation | L10 — Perception and State Estimation | Notebooks not yet available |
+| 9 | Imitation Learning | Not yet prepared | Notebooks not yet available |
+| 10 | Collision Detection and Contact Geometry | Not yet prepared | Notebooks not yet available |
+| 11 | Rigid Contact and Complementarity | Not yet prepared | Notebooks not yet available |
+| 12 | Compliant Contact Models | Not yet prepared | Notebooks not yet available |
+| 13 | Deformable Objects and Finite-Element Methods | Not yet prepared | Notebooks not yet available |
+| 14 | Differentiable Simulation and World Models | Not yet prepared | Notebooks not yet available |
+| 15 | Optimal Control | L9 — Optimal Control | Notebooks not yet available |
+| 16 | Reinforcement Learning | Not yet prepared | Notebooks not yet available |
+| 17 | Contact Planning, Control, and Learning | Not yet prepared | Notebooks not yet available |
+| 18 | Ethical Questions and Dual Use | Not yet prepared | Notebooks not yet available |
 
-**Chapter 4** combines forward, velocity, acceleration, and inverse kinematics. **Chapter 7** combines control with the former constrained IK/ID chapter, so it corresponds to both L6 and L8. **Chapter 9** also includes system identification. **Chapters 14 and 15** separately cover compliant contact and deformable objects / finite-element methods. **Chapter 16** connects differentiable simulation to learned world models. “Not yet prepared” refers to a dedicated current lecture deck, not to the availability of the book chapter.
+**Chapter 4** combines forward, velocity, acceleration, and inverse kinematics. **Chapter 7** combines control with the former constrained IK/ID chapter, so it corresponds to both L6 and L8. **Chapter 8** includes system identification. **Chapters 12 and 13** separately cover compliant contact and deformable objects / finite-element methods. **Chapter 14** connects differentiable simulation to learned world models. **Optimal Control (15)** and **Reinforcement Learning (16)** lead into **Contact Planning, Control, and Learning (17)**, which combines the former contact-planning and contact-learning chapters. “Not yet prepared” refers to a dedicated current lecture deck, not to the availability of the book chapter.
 
 ### Appendices
 
@@ -140,7 +139,7 @@ The book develops the theory independently of software. The [companion implement
 
 If you use the book or its companion materials, please cite:
 
-> Khadiv, M. (2026). *Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems*. Version dated 9 December 2026.
+> Khadiv, M. (2026). *Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems*. Version dated 10 December 2026.
 
 [Read the book](robotics-from-an-optimization-perspective.pdf) · [Download BibTeX](CITATION.bib)
 
@@ -149,7 +148,7 @@ If you use the book or its companion materials, please cite:
   author = {Khadiv, Majid},
   title = {Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems},
   year = {2026},
-  note = {Version dated 9 December 2026},
+  note = {Version dated 10 December 2026},
   url = {https://github.com/Atarilab/robotics-from-an-optimization-perspective/blob/main/robotics-from-an-optimization-perspective.pdf}
 }
 ```
