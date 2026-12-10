@@ -1,6 +1,6 @@
 # Companion materials by book chapter
 
-The current book has **19 chapters**. [Read the book](../robotics-from-an-optimization-perspective.pdf) or use the [complete chapter and appendix index](../README.md#find-material-by-chapter).
+The current book has **18 chapters**. [Read the book](../robotics-from-an-optimization-perspective.pdf) or use the [complete chapter and appendix index](../README.md#find-material-by-chapter).
 
 ## Available code
 
