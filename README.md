@@ -4,30 +4,30 @@
 
 ## Find material by chapter
 
-The table follows the current **18-chapter book**. Part I (Chapters 1–9) develops the foundations; Part II (Chapters 10–18) develops contact and simulation models, optimal control, reinforcement learning, and their application to contact-rich robotics. Lecture numbers refer to the existing **2026–2027 decks** and are unchanged by this book reorganization. The [machine-readable chapter index](book-chapters.json) uses the same chapter titles and lecture mapping.
+The table follows the current **18-chapter book**. Part I (Chapters 1–8) develops the foundations; Part II (Chapters 9–18) develops contact and simulation models, optimal control, reinforcement learning, imitation learning, and their application to contact-rich robotics. Lecture numbers refer to the existing **2026–2027 decks** and are unchanged by this book reorganization. The [machine-readable chapter index](book-chapters.json) uses the same chapter titles and lecture mapping.
 
 | Book chapter | Current chapter title | Corresponding lecture(s) | Companion code |
 | --- | --- | --- | --- |
 | 1 | Introduction to Modern Robotics | L1 — Introduction | Notebooks not yet available |
 | 2 | Configuration Space | L2 — Configuration Space | Notebooks not yet available |
-| 3 | Rigid-Body Motion | Not yet prepared | Notebooks not yet available |
-| 4 | Robot Kinematics | Not yet prepared | Notebooks not yet available |
-| 5 | Robot Dynamics | Not yet prepared | Notebooks not yet available |
+| 3 | Rigid-Body Motion | L3 — Rigid-Body Motion | [Notebooks and examples](chapters/03-rigid-body-motion/) |
+| 4 | Robot Kinematics | L4 — Forward, Velocity, and Inverse Kinematics | [Notebooks and examples](chapters/04-robot-kinematics/) |
+| 5 | Robot Dynamics | L5 — Robot Dynamics | [Notebooks and examples](chapters/05-dynamics/) |
 | 6 | Motion Planning | L7 — Motion Planning | Notebooks not yet available |
 | 7 | Robot Control | L6 — IK/ID as quadratic programs; L8 — Robot Control | Notebooks not yet available |
 | 8 | Perception and State Estimation | L10 — Perception and State Estimation | Notebooks not yet available |
-| 9 | Imitation Learning | Not yet prepared | Notebooks not yet available |
-| 10 | Collision Detection and Contact Geometry | Not yet prepared | Notebooks not yet available |
-| 11 | Rigid Contact and Complementarity | Not yet prepared | Notebooks not yet available |
-| 12 | Compliant Contact Models | Not yet prepared | Notebooks not yet available |
-| 13 | Deformable Objects and Finite-Element Methods | Not yet prepared | Notebooks not yet available |
-| 14 | Differentiable Simulation and World Models | Not yet prepared | Notebooks not yet available |
-| 15 | Optimal Control | L9 — Optimal Control | Notebooks not yet available |
-| 16 | Reinforcement Learning | Not yet prepared | Notebooks not yet available |
+| 9 | Collision Detection and Contact Geometry | Not yet prepared | Notebooks not yet available |
+| 10 | Rigid Contact and Complementarity | Not yet prepared | Notebooks not yet available |
+| 11 | Compliant Contact Models | Not yet prepared | Notebooks not yet available |
+| 12 | Deformable Objects and Finite-Element Methods | Not yet prepared | Notebooks not yet available |
+| 13 | Differentiable Simulation and World Models | Not yet prepared | Notebooks not yet available |
+| 14 | Optimal Control | L9 — Optimal Control | Notebooks not yet available |
+| 15 | Reinforcement Learning | Not yet prepared | Notebooks not yet available |
+| 16 | Imitation Learning | Not yet prepared | Notebooks not yet available |
 | 17 | Contact Planning, Control, and Learning | Not yet prepared | Notebooks not yet available |
 | 18 | Ethical Questions and Dual Use | Not yet prepared | Notebooks not yet available |
 
-**Chapter 4** combines forward, velocity, acceleration, and inverse kinematics. **Chapter 7** combines control with the former constrained IK/ID chapter, so it corresponds to both L6 and L8. **Chapter 8** includes system identification. **Chapters 12 and 13** separately cover compliant contact and deformable objects / finite-element methods. **Chapter 14** connects differentiable simulation to learned world models. **Optimal Control (15)** and **Reinforcement Learning (16)** lead into **Contact Planning, Control, and Learning (17)**, which combines the former contact-planning and contact-learning chapters. “Not yet prepared” refers to a dedicated current lecture deck, not to the availability of the book chapter.
+**Chapter 4** combines forward, velocity, acceleration, and inverse kinematics. **Chapter 7** combines control with the former constrained IK/ID chapter, so it corresponds to both L6 and L8. **Chapter 8** includes system identification. **Chapters 11 and 12** separately cover compliant contact and deformable objects / finite-element methods. **Chapter 13** connects differentiable simulation to learned world models. **Optimal Control (14)**, **Reinforcement Learning (15)**, and **Imitation Learning (16)** lead into **Contact Planning, Control, and Learning (17)**, which combines the former contact-planning and contact-learning chapters. “Not yet prepared” refers to a dedicated current lecture deck, not to the availability of the book chapter.
 
 ### Appendices
 
