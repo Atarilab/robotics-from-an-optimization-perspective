@@ -4,7 +4,7 @@
 
 ## Find material by chapter
 
-The table follows the current **18-chapter book**. Part I (Chapters 1–8) develops the foundations; Part II (Chapters 9–18) develops contact and simulation models, optimal control, reinforcement learning, imitation learning, and their application to contact-rich robotics. Lecture numbers refer to the existing **2026–2027 decks** and are unchanged by this book reorganization. The [machine-readable chapter index](book-chapters.json) uses the same chapter titles and lecture mapping.
+The table follows the current **18-chapter book**. Part I (Chapters 1–8) develops the foundations; Part II (Chapters 9–18) develops contact and simulation models, optimal control, reinforcement learning, imitation learning, and their application to contact-rich robotics. Lecture numbers refer to the **2026–2027 decks**. The [machine-readable chapter index](book-chapters.json) uses the same chapter titles and lecture mapping.
 
 | Book chapter | Current chapter title | Corresponding lecture(s) | Companion code |
 | --- | --- | --- | --- |
@@ -26,8 +26,6 @@ The table follows the current **18-chapter book**. Part I (Chapters 1–8) devel
 | 16 | Imitation Learning | Not yet prepared | Notebooks not yet available |
 | 17 | Contact Planning, Control, and Learning | Not yet prepared | Notebooks not yet available |
 | 18 | Ethical Questions and Dual Use | Not yet prepared | Notebooks not yet available |
-
-**Chapter 4** combines forward, velocity, acceleration, and inverse kinematics. **Chapter 7** combines control with the former constrained IK/ID chapter, so it corresponds to both L6 and L8. **Chapter 8** includes system identification. **Chapters 11 and 12** separately cover compliant contact and deformable objects / finite-element methods. **Chapter 13** connects differentiable simulation to learned world models. **Optimal Control (14)**, **Reinforcement Learning (15)**, and **Imitation Learning (16)** lead into **Contact Planning, Control, and Learning (17)**, which combines the former contact-planning and contact-learning chapters. “Not yet prepared” refers to a dedicated current lecture deck, not to the availability of the book chapter.
 
 ### Appendices
 
@@ -111,8 +109,6 @@ requirements-kinematics.txt
 requirements-dynamics.txt
 ```
 
-The old `04-forward-kinematics`, `05-velocity-kinematics`, and `06-inverse-kinematics` folders contain compatibility links to Chapter 4. They preserve URLs in previously distributed slides and PDFs. New material uses the current chapter directory. The root-level L3 files are also compatibility links.
-
 ## Implementation details
 
 The book develops the theory independently of software. The [companion implementation guide](IMPLEMENTATION.md) records Pinocchio API calls, frame and storage conventions, dynamics checks, and links to the executable examples.
@@ -125,15 +121,6 @@ The book develops the theory independently of software. The [companion implement
 - Hat/vee connect vector coordinates and Lie-algebra matrices.
 - `M(q)` is reserved for the mass matrix, `N` for a null-space projector, `Z` for a null-space basis, and `eta` for a quaternion.
 - Each example states units, reference origins, frames, and quaternion ordering. Use manifold integration when configuration storage and tangent coordinates differ.
-
-## Add material for a chapter
-
-1. Use the current number, title, and directory in [book-chapters.json](book-chapters.json). Create the directory when its first example is ready.
-2. Add a short `README.md` with notebook descriptions, lecture references, prerequisites, and run instructions.
-3. Number notebooks in teaching order and make each runnable from top to bottom, with numerical checks and plots where useful.
-4. Put necessary model files in the chapter's `assets/` folder and credit external sources and licenses. Prefer small, self-contained examples.
-5. Update the chapter index, availability, lecture map, and links together. Keep a compatibility link when moving a previously published notebook or GUI.
-6. Run changed executable cells from a fresh kernel. Keep compact illustrative outputs; do not commit environments, checkpoints, private datasets, or large generated files.
 
 ## Cite the book
 
