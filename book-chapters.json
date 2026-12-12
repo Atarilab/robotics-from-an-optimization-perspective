@@ -60,58 +60,58 @@
     },
     {
       "number": 8,
-      "title": "Perception and State Estimation",
+      "title": "Optimal Control",
       "part": 1,
-      "directory": "chapters/08-perception-state-estimation",
-      "lecture": "L10",
+      "directory": "chapters/08-optimal-control",
+      "lecture": "L9",
       "material_available": false
     },
     {
       "number": 9,
-      "title": "Collision Detection and Contact Geometry",
-      "part": 2,
-      "directory": "chapters/09-collision-detection",
-      "lecture": null,
+      "title": "Perception and State Estimation",
+      "part": 1,
+      "directory": "chapters/09-perception-state-estimation",
+      "lecture": "L10",
       "material_available": false
     },
     {
       "number": 10,
-      "title": "Rigid Contact and Complementarity",
+      "title": "Collision Detection and Contact Geometry",
       "part": 2,
-      "directory": "chapters/10-rigid-contact",
+      "directory": "chapters/10-collision-detection",
       "lecture": null,
       "material_available": false
     },
     {
       "number": 11,
-      "title": "Compliant Contact Models",
+      "title": "Rigid Contact and Complementarity",
       "part": 2,
-      "directory": "chapters/11-compliant-contact",
+      "directory": "chapters/11-rigid-contact",
       "lecture": null,
       "material_available": false
     },
     {
       "number": 12,
-      "title": "Deformable Objects and Finite-Element Methods",
+      "title": "Compliant Contact Models",
       "part": 2,
-      "directory": "chapters/12-deformable-objects",
+      "directory": "chapters/12-compliant-contact",
       "lecture": null,
       "material_available": false
     },
     {
       "number": 13,
-      "title": "Differentiable Simulation and World Models",
+      "title": "Deformable Objects and Finite-Element Methods",
       "part": 2,
-      "directory": "chapters/13-differentiable-simulation-world-models",
+      "directory": "chapters/13-deformable-objects",
       "lecture": null,
       "material_available": false
     },
     {
       "number": 14,
-      "title": "Optimal Control",
+      "title": "Differentiable Simulation and World Models",
       "part": 2,
-      "directory": "chapters/14-optimal-control",
-      "lecture": "L9",
+      "directory": "chapters/14-differentiable-simulation-world-models",
+      "lecture": null,
       "material_available": false
     },
     {

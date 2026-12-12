@@ -4,7 +4,7 @@
 
 ## Find material by chapter
 
-The table follows the current **18-chapter book**. Part I (Chapters 1–8) develops the foundations; Part II (Chapters 9–18) develops contact and simulation models, optimal control, reinforcement learning, imitation learning, and their application to contact-rich robotics. Lecture numbers refer to the **2026–2027 decks**. The [machine-readable chapter index](book-chapters.json) uses the same chapter titles and lecture mapping.
+The table follows the current **18-chapter book**. Part I (Chapters 1–9) develops the foundations. Part II (Chapters 10–18) develops contact and simulation models, reinforcement learning, imitation learning, and their application to contact-rich robotics. Lecture numbers refer to the **2026–2027 decks**. The [machine-readable chapter index](book-chapters.json) uses the same chapter titles and lecture mapping.
 
 | Book chapter | Current chapter title | Corresponding lecture(s) | Companion code |
 | --- | --- | --- | --- |
@@ -15,13 +15,13 @@ The table follows the current **18-chapter book**. Part I (Chapters 1–8) devel
 | 5 | Robot Dynamics | L5 — Robot Dynamics | [Notebooks and examples](chapters/05-dynamics/) |
 | 6 | Motion Planning | L7 — Motion Planning | Notebooks not yet available |
 | 7 | Robot Control | L6 — IK/ID as quadratic programs; L8 — Robot Control | Notebooks not yet available |
-| 8 | Perception and State Estimation | L10 — Perception and State Estimation | Notebooks not yet available |
-| 9 | Collision Detection and Contact Geometry | Not yet prepared | Notebooks not yet available |
-| 10 | Rigid Contact and Complementarity | Not yet prepared | Notebooks not yet available |
-| 11 | Compliant Contact Models | Not yet prepared | Notebooks not yet available |
-| 12 | Deformable Objects and Finite-Element Methods | Not yet prepared | Notebooks not yet available |
-| 13 | Differentiable Simulation and World Models | Not yet prepared | Notebooks not yet available |
-| 14 | Optimal Control | L9 — Optimal Control | Notebooks not yet available |
+| 8 | Optimal Control | L9 — Optimal Control | Notebooks not yet available |
+| 9 | Perception and State Estimation | L10 — Perception and State Estimation | Notebooks not yet available |
+| 10 | Collision Detection and Contact Geometry | Not yet prepared | Notebooks not yet available |
+| 11 | Rigid Contact and Complementarity | Not yet prepared | Notebooks not yet available |
+| 12 | Compliant Contact Models | Not yet prepared | Notebooks not yet available |
+| 13 | Deformable Objects and Finite-Element Methods | Not yet prepared | Notebooks not yet available |
+| 14 | Differentiable Simulation and World Models | Not yet prepared | Notebooks not yet available |
 | 15 | Reinforcement Learning | Not yet prepared | Notebooks not yet available |
 | 16 | Imitation Learning | Not yet prepared | Notebooks not yet available |
 | 17 | Contact Planning, Control, and Learning | Not yet prepared | Notebooks not yet available |
