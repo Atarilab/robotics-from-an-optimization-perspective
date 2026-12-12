@@ -4,7 +4,7 @@
 
 ## Find material by chapter
 
-The table follows the current **18-chapter book**. Part I (Chapters 1–9) develops the foundations. Part II (Chapters 10–18) develops contact and simulation models, reinforcement learning, imitation learning, and their application to contact-rich robotics. Lecture numbers refer to the **2026–2027 decks**. The [machine-readable chapter index](book-chapters.json) uses the same chapter titles and lecture mapping.
+The table follows the current **18-chapter book**. Part I (Chapters 1–9) develops the foundations. Part II (Chapters 10–18) develops contact and simulation models, contact planning and control, reinforcement learning, and imitation learning. Lecture numbers refer to the **2026–2027 decks**. The [machine-readable chapter index](book-chapters.json) uses the same chapter titles and lecture mapping.
 
 | Book chapter | Current chapter title | Corresponding lecture(s) | Companion code |
 | --- | --- | --- | --- |
@@ -22,9 +22,9 @@ The table follows the current **18-chapter book**. Part I (Chapters 1–9) devel
 | 12 | Compliant Contact Models | Not yet prepared | Notebooks not yet available |
 | 13 | Deformable Objects and Finite-Element Methods | Not yet prepared | Notebooks not yet available |
 | 14 | Differentiable Simulation and World Models | Not yet prepared | Notebooks not yet available |
-| 15 | Reinforcement Learning | Not yet prepared | Notebooks not yet available |
-| 16 | Imitation Learning | Not yet prepared | Notebooks not yet available |
-| 17 | Contact Planning, Control, and Learning | Not yet prepared | Notebooks not yet available |
+| 15 | Contact Planning, Control, and Learning | Not yet prepared | Notebooks not yet available |
+| 16 | Reinforcement Learning | Not yet prepared | Notebooks not yet available |
+| 17 | Imitation Learning | Not yet prepared | Notebooks not yet available |
 | 18 | Ethical Questions and Dual Use | Not yet prepared | Notebooks not yet available |
 
 ### Appendices
@@ -126,7 +126,7 @@ The book develops the theory independently of software. The [companion implement
 
 If you use the book or its companion materials, please cite:
 
-> Khadiv, M. (2026). *Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems*. Version dated 12 December 2026.
+> Khadiv, M. (2026). *Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems*. Version dated 13 December 2026.
 
 [Read the book](robotics-from-an-optimization-perspective.pdf) · [Download BibTeX](CITATION.bib)
 
@@ -135,7 +135,7 @@ If you use the book or its companion materials, please cite:
   author = {Khadiv, Majid},
   title = {Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems},
   year = {2026},
-  note = {Version dated 12 December 2026},
+  note = {Version dated 13 December 2026},
   url = {https://github.com/Atarilab/robotics-from-an-optimization-perspective/blob/main/robotics-from-an-optimization-perspective.pdf}
 }
 ```

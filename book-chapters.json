@@ -1,6 +1,6 @@
 {
   "book_title": "Robotics from an Optimization Perspective: From Foundations to Contact-rich Systems",
-  "book_version": "12 December 2026",
+  "book_version": "13 December 2026",
   "chapters": [
     {
       "number": 1,
@@ -116,25 +116,25 @@
     },
     {
       "number": 15,
-      "title": "Reinforcement Learning",
+      "title": "Contact Planning, Control, and Learning",
       "part": 2,
-      "directory": "chapters/15-reinforcement-learning",
+      "directory": "chapters/15-contact-planning-control-learning",
       "lecture": null,
       "material_available": false
     },
     {
       "number": 16,
-      "title": "Imitation Learning",
+      "title": "Reinforcement Learning",
       "part": 2,
-      "directory": "chapters/16-imitation-learning",
+      "directory": "chapters/16-reinforcement-learning",
       "lecture": null,
       "material_available": false
     },
     {
       "number": 17,
-      "title": "Contact Planning, Control, and Learning",
+      "title": "Imitation Learning",
       "part": 2,
-      "directory": "chapters/17-contact-planning-control-learning",
+      "directory": "chapters/17-imitation-learning",
       "lecture": null,
       "material_available": false
     },
