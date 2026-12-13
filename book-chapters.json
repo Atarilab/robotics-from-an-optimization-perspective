@@ -48,7 +48,7 @@
       "part": 1,
       "directory": "chapters/06-planning",
       "lecture": "L6",
-      "material_available": false
+      "material_available": true
     },
     {
       "number": 7,
@@ -56,7 +56,7 @@
       "part": 1,
       "directory": "chapters/07-control",
       "lecture": "L7",
-      "material_available": false
+      "material_available": true
     },
     {
       "number": 8,
@@ -64,7 +64,7 @@
       "part": 1,
       "directory": "chapters/08-optimal-control",
       "lecture": "L8",
-      "material_available": false
+      "material_available": true
     },
     {
       "number": 9,
@@ -72,7 +72,7 @@
       "part": 1,
       "directory": "chapters/09-perception-state-estimation",
       "lecture": "L9",
-      "material_available": false
+      "material_available": true
     },
     {
       "number": 10,
@@ -80,7 +80,7 @@
       "part": 2,
       "directory": "chapters/10-collision-detection",
       "lecture": "L10",
-      "material_available": false
+      "material_available": true
     },
     {
       "number": 11,
@@ -88,7 +88,7 @@
       "part": 2,
       "directory": "chapters/11-rigid-contact",
       "lecture": "L11",
-      "material_available": false
+      "material_available": true
     },
     {
       "number": 12,
@@ -96,7 +96,7 @@
       "part": 2,
       "directory": "chapters/12-compliant-contact",
       "lecture": "L12",
-      "material_available": false
+      "material_available": true
     },
     {
       "number": 13,
@@ -104,7 +104,7 @@
       "part": 2,
       "directory": "chapters/13-deformable-objects",
       "lecture": "L13",
-      "material_available": false
+      "material_available": true
     },
     {
       "number": 14,
@@ -112,7 +112,7 @@
       "part": 2,
       "directory": "chapters/14-differentiable-simulation-world-models",
       "lecture": "L14",
-      "material_available": false
+      "material_available": true
     },
     {
       "number": 15,
@@ -120,7 +120,7 @@
       "part": 2,
       "directory": "chapters/15-reinforcement-learning",
       "lecture": "L15",
-      "material_available": false
+      "material_available": true
     },
     {
       "number": 16,
@@ -128,7 +128,7 @@
       "part": 2,
       "directory": "chapters/16-imitation-learning",
       "lecture": "L16",
-      "material_available": false
+      "material_available": true
     },
     {
       "number": 17,
@@ -136,7 +136,7 @@
       "part": 2,
       "directory": "chapters/17-contact-planning-control-learning",
       "lecture": "L17",
-      "material_available": false
+      "material_available": true
     },
     {
       "number": 18,
