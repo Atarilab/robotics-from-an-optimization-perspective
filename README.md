@@ -13,18 +13,18 @@ The table follows the current **18-chapter book**. Part I (Chapters 1–9) devel
 | 3 | Rigid-Body Motion | L3 — Rigid-Body Motion | [Notebooks and examples](chapters/03-rigid-body-motion/) |
 | 4 | Robot Kinematics | L4 — Forward, Velocity, and Inverse Kinematics | [Notebooks and examples](chapters/04-robot-kinematics/) |
 | 5 | Robot Dynamics | L5 — Robot Dynamics | [Notebooks and examples](chapters/05-dynamics/) |
-| 6 | Motion Planning | L6 — Motion Planning | Notebooks not yet available |
-| 7 | Robot Control | L7 — Robot Control | Notebooks not yet available |
-| 8 | Optimal Control | L8 — Optimal Control | Notebooks not yet available |
-| 9 | Perception and State Estimation | L9 — Perception and State Estimation | Notebooks not yet available |
-| 10 | Collision Detection and Contact Geometry | L10 — Collision Detection and Contact Geometry | Notebooks not yet available |
-| 11 | Rigid Contact and Complementarity | L11 — Rigid Contact and Complementarity | Notebooks not yet available |
-| 12 | Compliant Contact Models | L12 — Compliant Contact Models | Notebooks not yet available |
-| 13 | Deformable Objects and Finite-Element Methods | L13 — Deformable Objects and Finite-Element Methods | Notebooks not yet available |
-| 14 | Differentiable Simulation and World Models | L14 — Differentiable Simulation and World Models | Notebooks not yet available |
-| 15 | Reinforcement Learning | L15 — Reinforcement Learning | Notebooks not yet available |
-| 16 | Imitation Learning | L16 — Imitation Learning | Notebooks not yet available |
-| 17 | Contact Planning, Control, and Learning | L17 — Contact Planning, Control, and Learning | Notebooks not yet available |
+| 6 | Motion Planning | L6 — Motion Planning | [Notebooks and examples](chapters/06-planning/) |
+| 7 | Robot Control | L7 — Robot Control | [Notebooks and examples](chapters/07-control/) |
+| 8 | Optimal Control | L8 — Optimal Control | [Notebooks and examples](chapters/08-optimal-control/) |
+| 9 | Perception and State Estimation | L9 — Perception and State Estimation | [Notebooks and examples](chapters/09-perception-state-estimation/) |
+| 10 | Collision Detection and Contact Geometry | L10 — Collision Detection and Contact Geometry | [Notebooks and examples](chapters/10-collision-detection/) |
+| 11 | Rigid Contact and Complementarity | L11 — Rigid Contact and Complementarity | [Notebooks and examples](chapters/11-rigid-contact/) |
+| 12 | Compliant Contact Models | L12 — Compliant Contact Models | [Notebooks and examples](chapters/12-compliant-contact/) |
+| 13 | Deformable Objects and Finite-Element Methods | L13 — Deformable Objects and Finite-Element Methods | [Notebooks and examples](chapters/13-deformable-objects/) |
+| 14 | Differentiable Simulation and World Models | L14 — Differentiable Simulation and World Models | [Notebooks and examples](chapters/14-differentiable-simulation-world-models/) |
+| 15 | Reinforcement Learning | L15 — Reinforcement Learning | [Notebooks and examples](chapters/15-reinforcement-learning/) |
+| 16 | Imitation Learning | L16 — Imitation Learning | [Notebooks and examples](chapters/16-imitation-learning/) |
+| 17 | Contact Planning, Control, and Learning | L17 — Contact Planning, Control, and Learning | [Notebooks and examples](chapters/17-contact-planning-control-learning/) |
 | 18 | Ethical Questions and Dual Use | Not yet prepared | Notebooks not yet available |
 
 ### Appendices
