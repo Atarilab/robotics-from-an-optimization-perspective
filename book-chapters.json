@@ -47,7 +47,7 @@
       "title": "Motion Planning",
       "part": 1,
       "directory": "chapters/06-planning",
-      "lecture": "L7",
+      "lecture": "L6",
       "material_available": false
     },
     {
@@ -55,7 +55,7 @@
       "title": "Robot Control",
       "part": 1,
       "directory": "chapters/07-control",
-      "lecture": "L6 / L8",
+      "lecture": "L7",
       "material_available": false
     },
     {
@@ -63,7 +63,7 @@
       "title": "Optimal Control",
       "part": 1,
       "directory": "chapters/08-optimal-control",
-      "lecture": "L9",
+      "lecture": "L8",
       "material_available": false
     },
     {
@@ -71,7 +71,7 @@
       "title": "Perception and State Estimation",
       "part": 1,
       "directory": "chapters/09-perception-state-estimation",
-      "lecture": "L10",
+      "lecture": "L9",
       "material_available": false
     },
     {
@@ -79,7 +79,7 @@
       "title": "Collision Detection and Contact Geometry",
       "part": 2,
       "directory": "chapters/10-collision-detection",
-      "lecture": null,
+      "lecture": "L10",
       "material_available": false
     },
     {
@@ -87,7 +87,7 @@
       "title": "Rigid Contact and Complementarity",
       "part": 2,
       "directory": "chapters/11-rigid-contact",
-      "lecture": null,
+      "lecture": "L11",
       "material_available": false
     },
     {
@@ -95,7 +95,7 @@
       "title": "Compliant Contact Models",
       "part": 2,
       "directory": "chapters/12-compliant-contact",
-      "lecture": null,
+      "lecture": "L12",
       "material_available": false
     },
     {
@@ -103,7 +103,7 @@
       "title": "Deformable Objects and Finite-Element Methods",
       "part": 2,
       "directory": "chapters/13-deformable-objects",
-      "lecture": null,
+      "lecture": "L13",
       "material_available": false
     },
     {
@@ -111,7 +111,7 @@
       "title": "Differentiable Simulation and World Models",
       "part": 2,
       "directory": "chapters/14-differentiable-simulation-world-models",
-      "lecture": null,
+      "lecture": "L14",
       "material_available": false
     },
     {
@@ -119,7 +119,7 @@
       "title": "Reinforcement Learning",
       "part": 2,
       "directory": "chapters/15-reinforcement-learning",
-      "lecture": null,
+      "lecture": "L15",
       "material_available": false
     },
     {
@@ -127,7 +127,7 @@
       "title": "Imitation Learning",
       "part": 2,
       "directory": "chapters/16-imitation-learning",
-      "lecture": null,
+      "lecture": "L16",
       "material_available": false
     },
     {
@@ -135,7 +135,7 @@
       "title": "Contact Planning, Control, and Learning",
       "part": 2,
       "directory": "chapters/17-contact-planning-control-learning",
-      "lecture": null,
+      "lecture": "L17",
       "material_available": false
     },
     {
