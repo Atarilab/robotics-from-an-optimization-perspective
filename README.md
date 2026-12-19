@@ -4,7 +4,9 @@
 
 ## Find material by chapter
 
-The table follows the current **18-chapter book**. Part I (Chapters 1–9) develops the foundations. Part II (Chapters 10–18) develops contact and simulation models, reinforcement learning, imitation learning, and their application to contact-rich robotics. Lecture numbers refer to the **2026–2027 decks**. The [machine-readable chapter index](book-chapters.json) uses the same chapter titles and lecture mapping.
+The tables follow the current **18-chapter book**. Part I (Chapters 1–9) develops the foundations. Part II (Chapters 10–18) develops contact and simulation models, reinforcement learning, imitation learning, and their application to contact-rich robotics. Lecture numbers refer to the **2026–2027 decks**. The [machine-readable chapter index](book-chapters.json) uses the same chapter titles and lecture mapping.
+
+### Part I. Foundations of Modern Robotics
 
 | Book chapter | Current chapter title | Corresponding lecture(s) | Companion code |
 | --- | --- | --- | --- |
@@ -17,6 +19,11 @@ The table follows the current **18-chapter book**. Part I (Chapters 1–9) devel
 | 7 | Robot Control | L7 — Robot Control | [Notebooks and examples](chapters/07-control/) |
 | 8 | Optimal Control | L8 — Optimal Control | [Notebooks and examples](chapters/08-optimal-control/) |
 | 9 | Perception and State Estimation | L9 — Perception and State Estimation | [Notebooks and examples](chapters/09-perception-state-estimation/) |
+
+### Part II. Contact-rich Robotics: Models and Decision Making
+
+| Book chapter | Current chapter title | Corresponding lecture(s) | Companion code |
+| --- | --- | --- | --- |
 | 10 | Collision Detection and Contact Geometry | L10 — Collision Detection and Contact Geometry | [Notebooks and examples](chapters/10-collision-detection/) |
 | 11 | Rigid Contact and Complementarity | L11 — Rigid Contact and Complementarity | [Notebooks and examples](chapters/11-rigid-contact/) |
 | 12 | Compliant Contact Models | L12 — Compliant Contact Models | [Notebooks and examples](chapters/12-compliant-contact/) |
